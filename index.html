@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penghitung Diskon Belanja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Diskonkuy</h1>
+        <p class="subtitle">Masukkan diskonmu kuy!</p>
+
+        <div class="form-group">
+            <label>Harga Barang (Rp)</label>
+            <input type="number" id="harga" placeholder="Masukkan harga barang">
+        </div>
+
+        <div class="form-group">
+            <label>Persentase Diskon (%)</label>
+            <input type="number" id="diskon" placeholder="Masukkan diskon">
+        </div>
+
+        <button id="btnHitung">Hitung Diskonkuy</button>
+        <button id="btnReset" class="reset">Reset Diskonkuy</button>
+
+        <div id="hasil" class="hasil">
+            <p>Hasil perhitungan Diskonkuy</p>
+        </div>
+
+        <!-- Fitur baru: Riwayat Perhitungan -->
+        <div class="riwayat-header">
+            <h3>Riwayat Perhitungan</h3>
+            <button id="btnHapusRiwayat" class="hapus">
+                Hapus Riwayat
+            </button>
+        </div>
+
+        <ul id="riwayat" class="riwayat">
+            <li class="kosong">Belum ada riwayat perhitungan.</li>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

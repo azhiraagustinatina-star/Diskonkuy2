@@ -1,0 +1,174 @@
+
+/* ===== Tema Maroon ===== */
+:root {
+    --maroon: #800020;
+    --maroon-gelap: #5c0017;
+    --maroon-hover: #66001a;
+    --blush: #f7eceb;
+    --blush-muda: #fcf6f5;
+    --garis: #e6cdd0;
+    --abu: #6b5b5e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--blush);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.container {
+    background: white;
+    width: 90%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    border-top: 6px solid var(--maroon);
+    box-shadow: 0 5px 20px rgba(92, 0, 23, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: var(--maroon);
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--abu);
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--maroon-gelap);
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--garis);
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--maroon);
+    box-shadow: 0 0 0 3px rgba(128, 0, 32, 0.15);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: var(--maroon);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+button:hover {
+    background: var(--maroon-hover);
+}
+
+.reset {
+    background: var(--abu);
+}
+
+.reset:hover {
+    background: #4d4043;
+}
+
+.hasil {
+    margin-top: 20px;
+    padding: 15px;
+    background: var(--blush-muda);
+    border: 1px solid var(--garis);
+    border-radius: 8px;
+    line-height: 1.8;
+}
+
+.hasil h3 {
+    color: var(--maroon);
+    margin-bottom: 8px;
+}
+
+.total {
+    color: var(--maroon);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* ===== Riwayat Perhitungan ===== */
+.riwayat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.riwayat-header h3 {
+    color: var(--maroon);
+}
+
+.hapus {
+    width: auto;
+    margin-top: 0;
+    padding: 6px 12px;
+    font-size: 13px;
+    background: transparent;
+    color: var(--maroon);
+    border: 1px solid var(--maroon);
+}
+
+.hapus:hover {
+    background: var(--maroon);
+    color: white;
+}
+
+.riwayat {
+    list-style: none;
+    max-height: 180px;
+    overflow-y: auto;
+}
+
+.riwayat li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 12px;
+    margin-bottom: 6px;
+    background: var(--blush-muda);
+    border: 1px solid var(--garis);
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.riwayat li strong {
+    color: var(--maroon);
+}
+
+.riwayat .kosong {
+    justify-content: center;
+    color: var(--abu);
+    background: none;
+    border: 1px dashed var(--garis);
+}
